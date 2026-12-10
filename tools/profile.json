@@ -1,0 +1,13 @@
+{
+  "login": "kkmia417",
+  "projects": [
+    {"repo": "TalkSystem", "title": "Talk System", "category": "UNITY / DIALOGUE TOOLING", "description": "CSV-driven dialogue, branching stories & a visual graph editor.", "icon": "dialogue"},
+    {"repo": "HarnessforCodex", "title": "Harness for Codex", "category": "PYTHON / DEVELOPER TOOLS", "description": "Reusable skills, validation & repeatable Codex workflows.", "icon": "terminal"},
+    {"repo": "YoutubeLooper", "title": "YouTube Looper", "category": "TYPESCRIPT / WEB APP", "description": "A web app for ad-free YouTube loop playback.", "icon": "play"}
+  ],
+  "stack": [
+    {"label": "GAME / CORE", "items": [["Unity", "U"], ["C#", "C#"], [".NET", ".N"], ["C++", "C++"]]},
+    {"label": "WEB / LANGUAGES", "items": [["TypeScript", "TS"], ["JavaScript", "JS"], ["React", "Re"], ["Node.js", "N"], ["Python", "Py"]]},
+    {"label": "TOOLS", "items": [["Git", "git"], ["GitHub", "GH"], ["Actions", ">_"], ["VS Code", "</>"], ["Rider", "RD"]]}
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="250" viewBox="0 0 470 250" role="img" aria-labelledby="title">
+<title id="title">GitHub statistics for kkmia417</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}.blink{animation:blink 3s steps(1) infinite}@keyframes blink{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){.blink{animation:none}}</style>
+<rect x="1" y="1" width="468" height="248" fill="#f8f5ed" rx="16" stroke="#d7e2df" stroke-width="2"/>
+<text x="26" y="37" fill="#526b74" font-size="13" letter-spacing="1">GITHUB / AT A GLANCE</text><text x="28" y="91" fill="#217c74" font-size="36" font-weight="bold">8</text><text x="28" y="115" fill="#526b74" font-size="11" >PUBLIC REPOS*</text><text x="255" y="91" fill="#217c74" font-size="36" font-weight="bold">0</text><text x="255" y="115" fill="#526b74" font-size="11" >STARS*</text><text x="28" y="169" fill="#217c74" font-size="36" font-weight="bold">1,772</text><text x="28" y="193" fill="#526b74" font-size="11" >CONTRIBUTIONS / YEAR</text><text x="28" y="230" fill="#526b74" font-size="10" >*Owned, non-fork public repositories</text>
+</svg>

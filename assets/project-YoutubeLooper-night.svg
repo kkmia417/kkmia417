@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="158" viewBox="0 0 960 158" role="img" aria-labelledby="title">
+<title id="title">YouTube Looper: A web app for ad-free YouTube loop playback.</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}.blink{animation:blink 3s steps(1) infinite}@keyframes blink{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){.blink{animation:none}}</style>
+<rect x="1" y="1" width="958" height="156" fill="#101a2b" rx="16" stroke="#304359" stroke-width="2"/>
+<rect x="24" y="24" width="108" height="108" fill="#172438" rx="12" stroke="#304359"/><rect x="43" y="48" width="70" height="50" fill="#91dac4" rx="8"/><path d="M70 59 L70 87 L92 73Z" fill="#172438"/><rect x="53" y="106" width="50" height="4" fill="#f3b18a" /><text x="156" y="39" fill="#91dac4" font-size="12" letter-spacing="1.4">TYPESCRIPT / WEB APP</text><text x="156" y="75" fill="#e6eee9" font-size="29" font-weight="bold">YouTube Looper</text><text x="156" y="105" fill="#a6bac5" font-size="15" >A web app for ad-free YouTube loop playback.</text><text x="156" y="133" fill="#a6bac5" font-size="12" >TypeScript   /   0 stars</text><text x="919" y="49" fill="#91dac4" font-size="25" text-anchor="end">↗</text>
+</svg>

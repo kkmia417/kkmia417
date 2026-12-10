@@ -1,88 +1,91 @@
-<!-- ====================================================== -->
-<!--  GitHub Profile README  ·  kkmia417                    -->
-<!--  Repo name MUST be "kkmia417" to show on your profile  -->
-<!-- ====================================================== -->
+<!--
+Profile: kkmia417 / 417
+Original SVG artwork: tools/render.py (Python standard library).
+Edit projects and tech tiles in tools/profile.json.
+Rebuild: python tools/render.py
+Refresh data: set GH_TOKEN, then run python tools/render.py --fetch
+GitHub Actions refreshes the artwork daily at 06:17 JST.
+Layout inspiration: https://github.com/sogawa10 (artwork and code are not copied).
+-->
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-night.svg">
+    <img src="./assets/banner-day.svg" width="100%" alt="417 / kkmia417 — Game Developer. A pixel-art workspace that changes from day to night.">
+  </picture>
+</p>
 
-<!-- Animated header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=417&fontColor=ffffff&fontSize=70&fontAlignY=35&desc=Game%20Developer%20·%20Unity%20·%20C%23&descAlignY=58&descSize=18" alt="banner" />
+<p align="center">
+  <a href="#about">About</a> · <a href="#projects">Projects</a> · <a href="#tech-stack">Tech Stack</a> · <a href="#activity">Activity</a> · <a href="#contact">Contact</a>
+</p>
 
-<!-- Typing animation -->
-<a href="https://github.com/kkmia417">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Two-player+asymmetric+spy+games;Truth+vs+Lies+%E2%80%94+gameplay+systems;Building+with+Unity+%26+C%23" alt="typing" />
+## About
+
+**417 / Game Developer**
+
+Unity・C#を中心に、ゲームと開発ツールを作っています。非対称マルチプレイ、ゲームプレイシステム、保守しやすい設計に関心があります。
+
+Building games and developer tools. Interested in asymmetric multiplayer, gameplay systems, and clean architecture.
+
+## Projects
+
+<a href="https://github.com/kkmia417/TalkSystem">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-TalkSystem-night.svg">
+    <img src="./assets/project-TalkSystem-day.svg" width="100%" alt="Talk System — CSV-driven dialogue tooling for Unity, with branching stories and a visual graph editor.">
+  </picture>
 </a>
 
-</div>
+<a href="https://github.com/kkmia417/HarnessforCodex">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-HarnessforCodex-night.svg">
+    <img src="./assets/project-HarnessforCodex-day.svg" width="100%" alt="Harness for Codex — Reusable skills, validation, and repeatable Codex workflows.">
+  </picture>
+</a>
 
-## 🎮 About Me
+<a href="https://github.com/kkmia417/YoutubeLooper">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-YoutubeLooper-night.svg">
+    <img src="./assets/project-YoutubeLooper-day.svg" width="100%" alt="YouTube Looper — A web app for ad-free YouTube loop playback.">
+  </picture>
+</a>
 
-```yaml
-name:      417
-role:      Game Developer
-focus:     Asymmetric multiplayer · Gameplay systems · Clean architecture
-```
+## Tech Stack
 
-## 🛠️ Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-night.svg">
+  <img src="./assets/stack-day.svg" width="100%" alt="Game / Core: Unity, C#, .NET, C++. Web / Languages: TypeScript, JavaScript, React, Node.js, Python. Tools: Git, GitHub, GitHub Actions, VS Code, Rider.">
+</picture>
 
-<div align="center">
+## Activity
 
-**Game / Core**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-night.svg">
+    <img src="./assets/stats-day.svg" width="49%" alt="GitHub statistics for kkmia417: public repositories, stars, and contributions.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-night.svg">
+    <img src="./assets/languages-day.svg" width="49%" alt="Languages by code bytes in owned public repositories; not a proficiency rating.">
+  </picture>
+</p>
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-night.svg">
+  <img src="./assets/contributions-day.svg" width="100%" alt="A year of GitHub-visible contributions for kkmia417. Updated daily.">
+</picture>
 
-**Web / Languages**
+<sub>Repository counts, stars, and language ratios cover owned public repositories, excluding forks. Contributions follow GitHub's visible calendar. Updated daily.</sub>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Contact
 
-**Tools**
+<p align="center">
+  <a href="mailto:kkmia417@gmail.com">Email</a> · <a href="https://x.com/kkmia417">X / @kkmia417</a> · <a href="https://github.com/kkmia417?tab=repositories">All repositories</a>
+</p>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Rider](https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kkmia417&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkmia417&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=kkmia417&theme=tokyonight&hide_border=true" alt="streak" />
-
-</div>
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kkmia417@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kkmia417)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kkmia417)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
-
-![Profile Views](https://komarev.com/ghpvc/?username=kkmia417&color=4FC3F7&style=flat-square&label=Profile+Views)
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg">
+    <img src="./assets/footer-day.svg" width="100%" alt="Build. Play. Repeat. Two pixel-art adventurers reach a checkpoint.">
+  </picture>
+</p>
