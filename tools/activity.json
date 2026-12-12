@@ -1,6 +1,6 @@
 {
   "login": "kkmia417",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "repositories": [
     {
       "name": "417-ProgramNote",
@@ -131,7 +131,7 @@
       "languages": {
         "edges": [
           {
-            "size": 652391,
+            "size": 680045,
             "node": {
               "name": "C#",
               "color": "#7355dd"
@@ -162,61 +162,6 @@
             "node": {
               "name": "Python",
               "color": "#3572A5"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "name": "WhiteRoom",
-      "url": "https://github.com/kkmia417/WhiteRoom",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-        "name": "C#",
-        "color": "#7355dd"
-      },
-      "languages": {
-        "edges": [
-          {
-            "size": 1374910,
-            "node": {
-              "name": "C#",
-              "color": "#7355dd"
-            }
-          },
-          {
-            "size": 140368,
-            "node": {
-              "name": "Python",
-              "color": "#3572A5"
-            }
-          },
-          {
-            "size": 96874,
-            "node": {
-              "name": "ShaderLab",
-              "color": "#222c37"
-            }
-          },
-          {
-            "size": 19973,
-            "node": {
-              "name": "HLSL",
-              "color": "#aace60"
-            }
-          },
-          {
-            "size": 15479,
-            "node": {
-              "name": "Wolfram Language",
-              "color": "#dd1100"
-            }
-          },
-          {
-            "size": 2213,
-            "node": {
-              "name": "PowerShell",
-              "color": "#012456"
             }
           }
         ]
@@ -258,7 +203,7 @@
     }
   ],
   "calendar": {
-    "totalContributions": 1773,
+    "totalContributions": 1898,
     "weeks": [
       {
         "contributionDays": [
@@ -692,7 +637,7 @@
           },
           {
             "date": "2026-03-11",
-            "contributionCount": 6
+            "contributionCount": 5
           },
           {
             "date": "2026-03-12",
@@ -984,7 +929,7 @@
           },
           {
             "date": "2026-05-14",
-            "contributionCount": 13
+            "contributionCount": 12
           },
           {
             "date": "2026-05-15",
@@ -1944,7 +1889,15 @@
           },
           {
             "date": "2026-12-10",
-            "contributionCount": 30
+            "contributionCount": 54
+          },
+          {
+            "date": "2026-12-11",
+            "contributionCount": 11
+          },
+          {
+            "date": "2026-12-12",
+            "contributionCount": 92
           }
         ]
       }
