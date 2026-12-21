@@ -1,6 +1,6 @@
 {
   "login": "kkmia417",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "repositories": [
     {
       "name": "417-ProgramNote",
@@ -203,40 +203,8 @@
     }
   ],
   "calendar": {
-    "totalContributions": 2304,
+    "totalContributions": 2493,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-12-14",
-            "contributionCount": 2
-          },
-          {
-            "date": "2025-12-15",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-16",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-17",
-            "contributionCount": 0
-          },
-          {
-            "date": "2025-12-18",
-            "contributionCount": 1
-          },
-          {
-            "date": "2025-12-19",
-            "contributionCount": 1
-          },
-          {
-            "date": "2025-12-20",
-            "contributionCount": 0
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -1898,6 +1866,18 @@
           {
             "date": "2026-12-19",
             "contributionCount": 131
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-20",
+            "contributionCount": 193
+          },
+          {
+            "date": "2026-12-21",
+            "contributionCount": 0
           }
         ]
       }
