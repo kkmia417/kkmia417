@@ -1,6 +1,6 @@
 {
   "login": "kkmia417",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "repositories": [
     {
       "name": "417-ProgramNote",
@@ -203,7 +203,7 @@
     }
   ],
   "calendar": {
-    "totalContributions": 2525,
+    "totalContributions": 2590,
     "weeks": [
       {
         "contributionDays": [
@@ -1889,7 +1889,11 @@
           },
           {
             "date": "2026-12-24",
-            "contributionCount": 0
+            "contributionCount": 59
+          },
+          {
+            "date": "2026-12-25",
+            "contributionCount": 6
           }
         ]
       }
